@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Afex Music - Blessd</title>
+    <link rel="stylesheet" href="styleAfex.css" />
+</head>
+<body>
+    <!-- Page loader -->
+    <div id="page-loader" class="page-loader" aria-hidden="false">
+        <div class="loader-content">
+            <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Afex Music">
+            <div class="spinner" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <header>
+        <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Logo del restaurante">
+        <h1 style="color: rgb(255, 255, 255);">Afex Music</h1>
+        <h2 style="color: rgb(255, 255, 255);">Artistas</h2>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./Blessd.html">Blessd</a></li>
+                <li><a href="./BadBunny.html">Bad Bunny</a></li>
+                <li><a href="./RyanCastro.html">Ryan Castro</a></li>
+                <li><a href="./KarolG.html">Karol G</a></li>
+                <li><a href="./Arcangel.html">Arcangel</a></li>
+                <li><a href="./MykeTowers.html">Myke Towers</a></li>
+                <li><a href="./cart.html">Carrito</a></li>
+                <li><a href="./InicioSesion.html">Comprar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="artist-info">
+
+        <!-- ARTICLE IZQUIERDA: FOTO DEL ARTISTA -->
+        <article class="artist-photo">
+            <img id="fotoArtista" src="./img/MikeTowers/MykeTowersF.jpg" alt="Foto del artista" />
+        </article>
+
+        <!-- ARTICLE DERECHA: INFO DEL ARTISTA -->
+        <article class="artist-details">
+            <h1 style="color: rgb(228, 145, 1);">Myke Towers</h1>
+            <p>
+                El joven fenómeno de la música urbana, el rapero y compositor Myke Towers se ha ganado un lugar de respeto y reconocimiento en uno de los mercados más competitivos de la música.
+            </p>
+
+            <h2 style="color: rgb(228, 145, 1);">Top 5 canciones más escuchadas del año</h2>
+            <ol>
+                <li>La Curiosidad - con 1.383.012.655 repoducciones en total </li>
+                <li>LALA - con 1.303.991.373 repoducciones en total</li>
+                <li>Pareja Del Año - con 990.386.290 repoducciones en total</li>
+                <li>Bandido - con 782.099.655 repoducciones en total</li>
+                <li>LA FALDA 01 - 719.465.274 en total</li>
+            </ol>
+        </article>
+
+    </section>
+
+    <!-- SECCIÓN DE ÁLBUMES -->
+    <section class="albums">
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/3YC3UkufiKRSwdBA1BDfHj" target="_blank">
+                <img src="./img/MikeTowers/ISLANDBOYZ.jpg" alt="Álbum 1" onmouseover="this.src='./img/MikeTowers/PosterIslandBoyz.jpg'" onmouseout="this.src='./img/MikeTowers/ISLANDBOYZ.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">ISLAND BOYZ</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('ISLAND BOYZ', 25000, './img/MikeTowers/PosterIslandBoyz.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/album/6NmYJszy5BaEm1WF4tJL7Z" target="_blank">
+                <img src="./img/MikeTowers/LAPANTERAN.jpg" alt="Álbum 2" onmouseover="this.src='./img/MikeTowers/PosterLaPantera.png'" onmouseout="this.src='./img/MikeTowers/LAPANTERAN.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">LA PANTERA NEGRA</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('LA PANTERA NEGRA', 25000, './img/MikeTowers/PosterLaPantera.png')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/3puAvurwvtvi1rodndIPW8" target="_blank">
+                <img src="./img/MikeTowers/LAVIDAESUNA.jpg" alt="Álbum 3" onmouseover="this.src='./img/MikeTowers/PosterLaVidaEsUna.png'" onmouseout="this.src='./img/MikeTowers/LAVIDAESUNA.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">LA VIDA ES UNA</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('LA VIDA ES UNA', 25000, './img/MikeTowers/PosterLaVidaEsUna.png')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/0G1YnsWxzQoJ2B1QtZLj1e" target="_blank">
+                <img src="./img/MikeTowers/LIKEMIIKE.jpg" alt="Álbum 4" onmouseover="this.src='./img/MikeTowers/PosterLykeMiike.jpg'" onmouseout="this.src='./img/MikeTowers/LIKEMIIKE.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">LYKE MIIKE</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('LYKE MIIKE', 25000, './img/MikeTowers/PosterLykeMiike.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/5qhxJXwhtjXAmCr22FXG3Q" target="_blank">
+                <img src="./img/MikeTowers/LIKEMIKE.jpg" alt="Álbum 5" onmouseover="this.src='./img/MikeTowers/PosterLykeMike.jpg'" onmouseout="this.src='./img/MikeTowers/LIKEMIKE.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">LYKE MIKE</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('LYKE MIKE', 25000, './img/MikeTowers/PosterLykeMike.jpg')">Agregar al Carrito</button>
+        </article>
+
+    </section>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="cerrar" aria-label="Cerrar">&times;</button>
+            <h2 id="modalTitle">Blessd</h2>
+            <p><strong>Top mundial:</strong> <span id="topMundial">#131</span></p>
+            <p><strong>Seguidores:</strong> <span id="seguidores">22,407,731</span></p>
+            <p><strong>Oyentes mensuales:</strong> <span id="oyentes">35,967,099</span></p>
+        </div>
+    </div>
+
+    <script src="infoAdd.js"></script>
+    <script src="cart.js"></script>
+    <div class="fixed-cart">
+        <a href="./cart.html">🛒</a>
+    </div>
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('page-loader');
+            if (!loader) return;
+            loader.classList.add('loaded');
+            setTimeout(() => {
+                if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+            }, 600);
+        });
+    </script>
+</body>
+</html>
+

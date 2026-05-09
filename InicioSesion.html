@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Compra</title>
+    <link rel="stylesheet" href="styleAfex.css">
+</head>
+
+
+
+<body>
+    <!-- Page loader -->
+    <div id="page-loader" class="page-loader" aria-hidden="false">
+        <div class="loader-content">
+            <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Afex Music">
+            <div class="spinner" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <header>
+        <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Logo del restaurante">
+        <h1 style="color: rgb(255, 255, 255);">Afex Music</h1>
+        <h2 style="color: rgb(114, 53, 172);">Compra</h2>
+
+        <nav>
+            <ul>
+                
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./Blessd.html">Blessd</a></li>
+                <li><a href="./BadBunny.html">Bad Bunny</a></li>
+                <li><a href="./RyanCastro.html">Ryan Castro</a></li>
+                <li><a href="./KarolG.html">Karol G</a></li>
+                <li><a href="./Arcangel.html">Arcangel</a></li>
+                <li><a href="./MykeTowers.html">Myke Towers</a></li>
+                <li><a href="./cart.html">Carrito</a></li>
+                <li><a href="./InicioSesion.html">Compra</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="form-section">
+        <div class="form-wrapper">
+            <div id="successMessage" class="success-message" role="status" aria-hidden="true">Compra realizada correctamente</div>
+            <form id="purchaseForm" action="procesar.php" method="post">
+
+                <h2>Información de Compra</h2>
+
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" name="nombre" id="nombre" required>
+
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" required>
+
+                <label for="direccion">Dirección de Envío</label>
+                <input type="text" name="direccion" id="direccion" required>
+
+                <label for="telefono">Teléfono</label>
+                <input type="tel" name="telefono" id="telefono" required>
+
+                <label for="metodo_pago">Método de Pago</label>
+                <select name="metodo_pago" id="metodo_pago" required>
+                    <option value="">Selecciona un método</option>
+                    <option value="tarjeta">Tarjeta de Crédito</option>
+                    <option value="paypal">PayPal</option>
+                    <option value="transferencia">Transferencia Bancaria</option>
+                </select>
+
+                <button type="submit">Confirmar Compra</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        (function(){
+            const form = document.getElementById('purchaseForm');
+            const msg = document.getElementById('successMessage');
+            form.addEventListener('submit', function(e){
+                e.preventDefault();
+                // mostrar mensaje
+                msg.classList.add('show');
+                msg.setAttribute('aria-hidden','false');
+                // desactivar botón para evitar envíos múltiples
+                const btn = form.querySelector('button[type="submit"]');
+                if(btn) btn.disabled = true;
+                // esperar 1.2s para que el usuario vea el mensaje y luego enviar
+                setTimeout(function(){
+                    form.submit();
+                }, 1200);
+            });
+        })();
+    </script>
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('page-loader');
+            if (!loader) return;
+            loader.classList.add('loaded');
+            setTimeout(() => {
+                if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+            }, 600);
+        });
+    </script>
+</body>
+</html>

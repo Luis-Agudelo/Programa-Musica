@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inicio</title>
+    <link rel="stylesheet" href="styleAfex.css">
+</head>
+<body>
+    <!-- Page loader -->
+    <div id="page-loader" class="page-loader" aria-hidden="false">
+        <div class="loader-content">
+            <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Afex Music">
+            <div class="spinner" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <header>
+        <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Logo del restaurante">
+        <h1 style="color: rgb(255, 255, 255);">Afex Music</h1>
+        <h2 style="color: rgb(255, 255, 255);">Artistas</h2>
+
+        <nav>
+            <ul>
+                
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./Blessd.html">Blessd</a></li>
+                <li><a href="./BadBunny.html">Bad Bunny</a></li>
+                <li><a href="./RyanCastro.html">Ryan Castro</a></li>
+                <li><a href="./KarolG.html">Karol G</a></li>
+                <li><a href="./Arcangel.html">Arcangel</a></li>
+                <li><a href="./MykeTowers.html">Myke Towers</a></li>
+                <li><a href="./cart.html">Carrito</a></li>
+                <li><a href="./InicioSesion.html">Comprar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <section>
+
+        <article>
+            <a href="https://open.spotify.com/search/Blessd" target="_blank" rel="noopener noreferrer">
+                <img src="./img/Blessd/BlessdF.jpg" alt="blessd">
+            </a>
+            <h3>Blessd</h3>
+            <p>Artista Colombiano</p>
+            <p>Su primer cancion es "Contigo" en el 2018</p>
+            <p>Su primer álbum es "Hecho en Medellín" en el 2021</p>
+        </article>
+
+        <article>
+            <a href="https://open.spotify.com/search/Bad%20Bunny" target="_blank" rel="noopener noreferrer">
+                <img src="./img/BabBunny/BadBunnyF.jpg" alt="Bad Bunny">
+            </a>
+            <h3>Bad Bunny</h3>
+            <p>Artista Puertorriqueño</p>
+            <p>Su primer cancion es "Diles" en el 2016</p>    
+            <p>Su primer álbum es "X100PRE" en el 2018</p>
+        </article>
+
+        <article>
+            <a href="https://open.spotify.com/search/Ryan%20Castro" target="_blank" rel="noopener noreferrer">
+                <img src="./img/RyanCastro/RyanCastroF.jpg" alt="Ryan Castro">
+            </a>
+            <h3>Ryan Castro</h3>
+            <p>Artista Colombiano</p>
+            <p>Su primer canción es "Tu Baby" en el 2021</p>
+            <p>Su primer álbum es "El Cantante del Ghetto" en el 2024</p>
+        </article>
+    </section>
+
+    <section>
+
+        <article>
+            <a href="https://open.spotify.com/search/Karol%20G" target="_blank" rel="noopener noreferrer">
+                <img src="./img/KarolG/KarolG1.jpg" alt="Karol G">
+            </a>
+            <h3>Karol G</h3>
+            <p>Artista Colombiana</p>
+            <p>Su primer canción es "En la Playa" en el 2007</p>
+            <p>Su primer álbum es "Ustoppable" en el 2017</p>
+        </article>
+
+        <article>
+            <a href="https://open.spotify.com/search/Arcangel" target="_blank" rel="noopener noreferrer">
+                <img src="./img/Arcangel/ArcangelF.jpg" alt="Arcangel">
+            </a>
+            <h3>Arcangel</h3>
+            <p>Artista Puertorriqueño</p>
+            <p>Su primer canción es "Traficando" en el 2005</p>    
+            <p>Su primer álbum es "El Fenomeno" en el 2005</p>
+        </article>
+
+        <article>
+            <a href="https://open.spotify.com/search/Myke%20Towers" target="_blank" rel="noopener noreferrer">
+                <img src="./img/MikeTowers/MykeTowersF.jpg" alt="Myke Towers">
+            </a>
+            <h3>Myke Towers</h3>
+            <p>Artista Puertorriqueño</p>
+            <p>Su primer canción es "Transformer Freestyle" en el 2013</p>
+            <p>Su primer álbum es "El Final del Principio" en el 2015</p>
+        </article>
+    </section>
+
+</body>
+    <script>
+        // Oculta el loader cuando la página termina de cargar
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('page-loader');
+            if (!loader) return;
+            loader.classList.add('loaded');
+            setTimeout(() => {
+                if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+            }, 600);
+        });
+    </script>
+</html>

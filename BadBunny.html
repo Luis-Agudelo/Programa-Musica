@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Afex Music - Bad Bunny</title>
+    <link rel="stylesheet" href="styleAfex.css" />
+</head>
+<body>
+    <!-- Page loader -->
+    <div id="page-loader" class="page-loader" aria-hidden="false">
+        <div class="loader-content">
+            <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Afex Music">
+            <div class="spinner" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <header>
+        <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Logo del restaurante">
+        <h1 style="color: rgb(255, 255, 255);">Afex Music</h1>
+        <h2 style="color: rgb(255, 255, 255);">Artistas</h2>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./Blessd.html">Blessd</a></li>
+                <li><a href="./BadBunny.html">Bad Bunny</a></li>
+                <li><a href="./RyanCastro.html">Ryan Castro</a></li>
+                <li><a href="./KarolG.html">Karol G</a></li>
+                <li><a href="./Arcangel.html">Arcangel</a></li>
+                <li><a href="./MykeTowers.html">Myke Towers</a></li>
+                <li><a href="./cart.html">Carrito</a></li>
+                <li><a href="./InicioSesion.html">Comprar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="artist-info">
+
+        <!-- ARTICLE IZQUIERDA: FOTO DEL ARTISTA -->
+        <article class="artist-photo">
+            <img id="fotoArtista" src="./img/BabBunny/BadBunnyF.jpg" alt="Foto del artista" />
+        </article>
+
+        <!-- ARTICLE DERECHA: INFO DEL ARTISTA -->
+        <article class="artist-details">
+            <h1 style="color: rgb(113, 199, 74);">Bad Bunny</h1>
+            <p>
+                Bad Bunny is a young urban music singer, rapper and producer originally from Puerto Rico. This talented artist has demonstrated his already overwhelming power, influence and demand with completely sold-out concerts all over Europe, Latin America and the U.S..
+            </p>
+
+            <h2 style="color: rgb(113, 199, 74);">Top 5 canciones más escuchadas del año</h2>
+            <ol>
+                <li>DÁKITI - con 2.342.649.544 repoducciones en total </li>
+                <li>LA CANCIÓN - con 2.302.471.813 repoducciones en total</li>
+                <li>Me Porto Bonito - con 2.164.879.521 repoducciones en total</li>
+                <li>Titi Me Preguntó - con 1.873.503.098 repoducciones en total</li>
+                <li>Ojitos Lindos - con 1.801.651.463 en total</li>
+            </ol>
+        </article>
+
+    </section>
+
+    <!-- SECCIÓN DE ÁLBUMES -->
+    <section class="albums">
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/5K79FLRUCSysQnVESLcTdb" target="_blank">
+                <img src="./img/BabBunny/DebiTirar.jpg" alt="Álbum 1" onmouseover="this.src='./img/BabBunny/PosterDebiTirarMasFotos.png'" onmouseout="this.src='./img/BabBunny/DebiTirar.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">BeBÍ TiRAR MáS FOToS</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('BeBÍ TiRAR MáS FOToS', 25000, './img/BabBunny/PosterDebiTirarMasFotos.png')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/4FftCsAcXXD1nFO9RFUNFO" target="_blank">
+                <img src="./img/BabBunny/NadieSabe.jpg" alt="Álbum 2" onmouseover="this.src='./img/BabBunny/PosterNadieSabeLoQueVaPasarMañana.png'" onmouseout="this.src='./img/BabBunny/NadieSabe.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">nadie sabe lo que va a pasar mañana</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('nadie sabe lo que va a pasar mañana', 25000, './img/BabBunny/PosterNadieSabeLoQueVaPasarMañana.png')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/6ylFfzx32ICw4L1A7YWNLN" target="_blank">
+                <img src="./img/BabBunny/Oasis.jpg" alt="Álbum 3" onmouseover="this.src='./img/BabBunny/PosterOasis.jpg'" onmouseout="this.src='./img/BabBunny/Oasis.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">OASIS</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('OASIS', 25000, './img/BabBunny/PosterOasis.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/2d9BCZeAAhiZWPpbX9aPCW" target="_blank">
+                <img src="./img/BabBunny/ultimoTour.jpg" alt="Álbum 4" onmouseover="this.src='./img/BabBunny/PosterElUltimoTourDelMundo.jpg'" onmouseout="this.src='./img/BabBunny/ultimoTour.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">EL ÚLTIMO TOUR DEL MUNDO</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('EL ÚLTIMO TOUR DEL MUNDO', 25000, './img/BabBunny/PosterElUltimoTourDelMundo.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/3RQQmkQEvNCY4prGKE6oc5" target="_blank">
+                <img src="./img/BabBunny/UVST.jpg" alt="Álbum 5" onmouseover="this.src='./img/BabBunny/PosterUnVeranoSinTi.jpg'" onmouseout="this.src='./img/BabBunny/UVST.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">Un Verano Sin Ti</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('Un Verano Sin Ti', 25000, './img/BabBunny/PosterUnVeranoSinTi.jpg')">Agregar al Carrito</button>
+        </article>
+
+    </section>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="cerrar" aria-label="Cerrar">&times;</button>
+            <h2 id="modalTitle">Bad Bunny</h2>
+            <p><strong>Top mundial:</strong> <span id="topMundial">#13</span></p>
+            <p><strong>Seguidores:</strong> <span id="seguidores">104.550.249</span></p>
+            <p><strong>Oyentes mensuales:</strong> <span id="oyentes">79.681.442</span></p>
+        </div>
+    </div>
+
+    <script src="infoAdd.js"></script>
+    <script src="cart.js"></script>
+    <div class="fixed-cart">
+        <a href="./cart.html">🛒</a>
+    </div>
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('page-loader');
+            if (!loader) return;
+            loader.classList.add('loaded');
+            setTimeout(() => {
+                if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+            }, 600);
+        });
+    </script>
+</body>
+</html>

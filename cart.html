@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Afex Music - Carrito</title>
+    <link rel="stylesheet" href="styleAfex.css" />
+</head>
+<body>
+
+    <!-- Page loader -->
+    <div id="page-loader" class="page-loader" aria-hidden="false">
+        <div class="loader-content">
+            <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Afex Music">
+            <div class="spinner" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <header>
+        <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Logo del restaurante">
+        <h1 style="color: rgb(255, 255, 255);">Afex Music</h1>
+        <h2 style="color: rgb(255, 255, 255);">Carrito de Compras</h2>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./Blessd.html">Blessd</a></li>
+                <li><a href="./BadBunny.html">Bad Bunny</a></li>
+                <li><a href="./RyanCastro.html">Ryan Castro</a></li>
+                <li><a href="./KarolG.html">Karol G</a></li>
+                <li><a href="./Arcangel.html">Arcangel</a></li>
+                <li><a href="./MykeTowers.html">Myke Towers</a></li>
+                <li><a href="./cart.html">Carrito</a></li>
+                <li><a href="./InicioSesion.html">Comprar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="cart-section">
+        <h2>Tu Carrito de Compras</h2>
+        <div id="cart-items"></div>
+        <div id="cart-total" class="cart-total"></div>
+        <div class="cart-actions">
+            <button onclick="clearCart()" class="clear-btn">Vaciar Carrito</button>
+            <button onclick="checkout()" class="checkout-btn">Proceder al Pago</button>
+        </div>
+    </section>
+
+    <script src="cart.js"></script>
+    <script>
+        function displayCart() {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            let cartItems = document.getElementById('cart-items');
+            let total = 0;
+            cartItems.innerHTML = '';
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p style="text-align:center; color: rgba(200, 200, 230, 0.8);">Tu carrito está vacío</p>';
+                document.getElementById('cart-total').innerHTML = '<h3>Total: $0</h3>';
+                return;
+            }
+            
+            cart.forEach((item, index) => {
+                let quantity = item.quantity || 1;
+                let itemTotal = item.price * quantity;
+                total += itemTotal;
+                cartItems.innerHTML += `
+                    <div class="cart-item">
+                        <img src="${item.image}" alt="${item.name}" style="width:100px;">
+                        <div style="flex:1;">
+                            <h3>${item.name}</h3>
+                            <p>Cantidad: <strong>${quantity}x</strong> | Precio unitario: $${item.price}</p>
+                        </div>
+                        <div style="text-align: right; margin-right: 20px;">
+                            <p style="font-size: 16px; font-weight: bold;">Subtotal: $${itemTotal}</p>
+                        </div>
+                        <button onclick="removeFromCart(${index})">Eliminar</button>
+                    </div>
+                `;
+            });
+            document.getElementById('cart-total').innerHTML = `
+                <p>Subtotal: $${total}</p>
+                <p>IVA (19%): $${(total * 0.19).toFixed(2)}</p>
+                <h3>Total: $${(total * 1.19).toFixed(2)}</h3>
+            `;
+        }
+
+        function removeFromCart(index) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.splice(index, 1);
+            localStorage.setItem('cart', JSON.stringify(cart));
+            displayCart();
+        }
+
+        function clearCart() {
+            localStorage.removeItem('cart');
+            displayCart();
+        }
+
+        function checkout() {
+            let totalElement = document.getElementById('cart-total').querySelector('h3');
+            let total = totalElement ? totalElement.innerText.split('$')[1] : '0';
+            // Limpiar carrito antes de proceder al pago
+            localStorage.removeItem('cart');
+            // Actualizar la vista
+            displayCart();
+            // Mostrar toast y redirigir después
+            if (typeof showToast === 'function') {
+                showToast('Procediendo al pago. Total a pagar: $' + total, 1600);
+                setTimeout(function(){ window.location.href = 'InicioSesion.html'; }, 1700);
+            } else {
+                window.location.href = 'InicioSesion.html';
+            }
+        }
+
+        window.onload = displayCart;
+    </script>
+    <script>
+        // Oculta el loader cuando la página termina de cargar
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('page-loader');
+            if (!loader) return;
+            // aplicar clase para transición y luego ocultar del DOM
+            loader.classList.add('loaded');
+            setTimeout(() => {
+                if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+            }, 600);
+        });
+    </script>
+</body>
+</html>

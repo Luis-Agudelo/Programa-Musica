@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Afex Music - Ryan Castro</title>
+    <link rel="stylesheet" href="styleAfex.css" />
+</head>
+<body>
+    <!-- Page loader -->
+    <div id="page-loader" class="page-loader" aria-hidden="false">
+        <div class="loader-content">
+            <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Afex Music">
+            <div class="spinner" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <header>
+        <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Logo del restaurante">
+        <h1 style="color: rgb(255, 255, 255);">Afex Music</h1>
+        <h2 style="color: rgb(255, 255, 255);">Artistas</h2>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./Blessd.html">Blessd</a></li>
+                <li><a href="./BadBunny.html">Bad Bunny</a></li>
+                <li><a href="./RyanCastro.html">Ryan Castro</a></li>
+                <li><a href="./KarolG.html">Karol G</a></li>
+                <li><a href="./Arcangel.html">Arcangel</a></li>
+                <li><a href="./MykeTowers.html">Myke Towers</a></li>
+                <li><a href="./cart.html">Carrito</a></li>
+                <li><a href="./InicioSesion.html">Comprar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="artist-info">
+
+        <!-- ARTICLE IZQUIERDA: FOTO DEL ARTISTA -->
+        <article class="artist-photo">
+            <img id="fotoArtista" src="./img/RyanCastro/RyanCastroF.jpg" alt="Foto del artista" />
+        </article>
+
+        <!-- ARTICLE DERECHA: INFO DEL ARTISTA -->
+        <article class="artist-details">
+            <h1 style="color: rgb(227, 9, 9);">Ryan Castro</h1>
+            <p>
+                Mi nombre es Bryan David Castro Sosa más conocido como Ryan Castro soy un artista colombiano, paisa, apasionado por la música, por el arte y por hacer temas diferentes para todos ustedes!!
+            </p>
+
+            <h2 style="color: rgb(227, 9, 9);">Top 5 canciones más escuchadas del año</h2>
+            <ol>
+                <li>Jordon - con 625.767.844 repoducciones en total </li>
+                <li>QUEMA - con 576.417.806 repoducciones en total</li>
+                <li>Monastery - con 399.285.545 repoducciones en total</li>
+                <li>Mujeriego - con 358.023.002 repoducciones en total</li>
+                <li>Malory - con 296.043.629 en total</li>
+            </ol>
+        </article>
+
+    </section>
+
+    <!-- SECCIÓN DE ÁLBUMES -->
+    <section class="albums">
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/0d9r31X5eeyHWLkYAZIxmE" target="_blank">
+                <img src="./img/RyanCastro/Elcantante.jpg" alt="Álbum 1" onmouseover="this.src='./img/RyanCastro/PosterElCantanteDelGhetto.jpg'" onmouseout="this.src='./img/RyanCastro/Elcantante.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">EL CANTANTE DEL GHETTO</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('EL CANTANTE DEL GHETTO', 25000, './img/RyanCastro/PosterElCantanteDelGhetto.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/0Xe21PnOMP2JbgaUXZkyNM" target="_blank">
+                <img src="./img/RyanCastro/hopi Sendé.jpg" alt="Álbum 2" onmouseover="this.src='./img/RyanCastro/PosterHopiSende.jpg'" onmouseout="this.src='./img/RyanCastro/hopi Sendé.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">HOPI SENDÉ</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('HOPI SENDÉ', 25000, './img/RyanCastro/PosterHopiSende.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/4fdcBGBSQvtI1DZ0PVxqCY" target="_blank">
+                <img src="./img/RyanCastro/losPiratas.jpg" alt="Álbum 3" onmouseover="this.src='./img/Proximamente.jpg'" onmouseout="this.src='./img/RyanCastro/losPiratas.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">Los Piratas</h3>
+            <h4 style="color: rgb(255, 255, 255);">Proximamente</h4>
+        
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/6Wu7QHl7uK1EBunS3YsPni" target="_blank">
+                <img src="./img/RyanCastro/Reggaetonea.jpg" alt="Álbum 4" onmouseover="this.src='./img/Proximamente.jpg'" onmouseout="this.src='./img/RyanCastro/Reggaetonea.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">Reggaetonea</h3>
+            <h4 style="color: rgb(255, 255, 255);">Proximamente</h4>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/31y7z1FuIhCugObdlkkN0c" target="_blank">
+                <img src="./img/RyanCastro/Sendé.jpg" alt="Álbum 5" onmouseover="this.src='./img/RyanCastro/PosterSende.jpg'" onmouseout="this.src='./img/RyanCastro/Sendé.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">SENDÉ</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('SENDÉ', 25000, './img/RyanCastro/PosterSende.jpg')">Agregar al Carrito</button>
+        </article>
+
+    </section>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="cerrar" aria-label="Cerrar">&times;</button>
+            <h2 id="modalTitle">Ryan Castro</h2>
+            <p><strong>Top mundial:</strong> <span id="topMundial">#322</span></p>
+            <p><strong>Seguidores:</strong> <span id="seguidores">4,625,461</span></p>
+            <p><strong>Oyentes mensuales:</strong> <span id="oyentes">23,507,701</span></p>
+        </div>
+    </div>
+
+    <script src="infoAdd.js"></script>
+    <script src="cart.js"></script>
+    <div class="fixed-cart">
+        <a href="./cart.html">🛒</a>
+    </div>
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('page-loader');
+            if (!loader) return;
+            loader.classList.add('loaded');
+            setTimeout(() => {
+                if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+            }, 600);
+        });
+    </script>
+</body>
+</html>

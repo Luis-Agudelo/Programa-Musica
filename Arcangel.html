@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Afex Music - Blessd</title>
+    <link rel="stylesheet" href="styleAfex.css" />
+</head>
+<body>
+    <!-- Page loader -->
+    <div id="page-loader" class="page-loader" aria-hidden="false">
+        <div class="loader-content">
+            <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Afex Music">
+            <div class="spinner" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <header>
+        <img src="./img/ChatGPT Image 11 dic 2025, 05_33_45 p.m..png" alt="Logo del restaurante">
+        <h1 style="color: rgb(255, 255, 255);">Afex Music</h1>
+        <h2 style="color: rgb(255, 255, 255);">Artistas</h2>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./Blessd.html">Blessd</a></li>
+                <li><a href="./BadBunny.html">Bad Bunny</a></li>
+                <li><a href="./RyanCastro.html">Ryan Castro</a></li>
+                <li><a href="./KarolG.html">Karol G</a></li>
+                <li><a href="./Arcangel.html">Arcangel</a></li>
+                <li><a href="./MykeTowers.html">Myke Towers</a></li>
+                <li><a href="./cart.html">Carrito</a></li>
+                <li><a href="./InicioSesion.html">Comprar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="artist-info">
+
+        <!-- ARTICLE IZQUIERDA: FOTO DEL ARTISTA -->
+        <article class="artist-photo">
+            <img id="fotoArtista" src="./img/Arcangel/ArcangelF.jpg" alt="Foto del artista" />
+        </article>
+
+        <!-- ARTICLE DERECHA: INFO DEL ARTISTA -->
+        <article class="artist-details">
+            <h1 style="color: rgb(217, 136, 37);">Arcangel</h1>
+            <p>
+                Austin Santos, conocido como Arcangel, nació en Nueva York el 23 de diciembre de 1985. Honrando su ascendencia puertorriqueño-dominicana, se trasladó a Puerto Rico en 1999 para dedicarse al Reggaeton.
+            </p>
+
+            <h2 style="color: rgb(217, 136, 37);">Top 5 canciones más escuchadas del año</h2>
+            <ol>
+                <li>Diles - con 1.189.294.760 repoducciones en total </li>
+                <li>La Jumpa - con 859.952.975 repoducciones en total</li>
+                <li>Ahora Dice - con 802.496.447 repoducciones en total</li>
+                <li>Tu No Vive Así - con 667.426.075 repoducciones en total</li>
+                <li>Sigues Con El- con 643.962.246 en total</li>
+            </ol>
+        </article>
+
+    </section>
+
+    <!-- SECCIÓN DE ÁLBUMES -->
+    <section class="albums">
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/5MLBEmgDNIltSfxvXesq9s" target="_blank">
+                <img src="./img/Arcangel/ELFenomeno.jpg" alt="Álbum 1" onmouseover="this.src='./img/Arcangel/PosterElFenomeno.jpg'" onmouseout="this.src='./img/Arcangel/ELFenomeno.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">El Fenomeno</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('El Fenomeno', 25000, './img/Arcangel/PosterElFenomeno.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/0CPLMVp7rMi3BkzAMve96K" target="_blank">
+                <img src="./img/Arcangel/HisdeunCapr.jpg" alt="Álbum 2" onmouseover="this.src='./img/Arcangel/PosterHistoriasDeUnCapricornio.jpg'" onmouseout="this.src='./img/Arcangel/HisdeunCapr.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">Historias de un Capricornio</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('Historias de un Capricornio', 25000, './img/Arcangel/PosterHistoriasDeUnCapricornio.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/1VkgKNe63Fqsyc7gRPQ1qC" target="_blank">
+                <img src="./img/Arcangel/LosFavoritos2.5.jpg" alt="Álbum 3" onmouseover="this.src='./img/Arcangel/PosterLosFavoritos2.5.jpg'" onmouseout="this.src='./img/Arcangel/LosFavoritos2.5.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">Los Favoritos 2.5</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('Los Favoritos 2.5', 25000, './img/Arcangel/PosterLosFavoritos2.5.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/album/0TnXanpr5ASzEcS5lEaKRN" target="_blank">
+                <img src="./img/Arcangel/PapiArca.jpg" alt="Álbum 4" onmouseover="this.src='./img/Arcangel/PosterPapiArca.jpg'" onmouseout="this.src='./img/Arcangel/PapiArca.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">Papi Arca</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('Papi Arca', 25000, './img/Arcangel/PosterPapiArca.jpg')">Agregar al Carrito</button>
+        </article>
+
+        <article class="album-card">
+            <a href="https://open.spotify.com/intl-es/album/2AvuFDqTlnxvYhyVaLU6NY" target="_blank">
+                <img src="./img/Arcangel/SR.SANTOS.jpg" alt="Álbum 5" onmouseover="this.src='./img/Arcangel/PosterSr.Santos.png'" onmouseout="this.src='./img/Arcangel/SR.SANTOS.jpg'">
+            </a>
+            <h3 style="color: rgb(255, 255, 255);">SR.SANTOS</h3>
+            <h4 style="color: rgb(255, 255, 255);">$25.000</h4>
+            <button onclick="addToCart('SR.SANTOS', 25000, './img/Arcangel/PosterSr.Santos.png')">Agregar al Carrito</button>
+        </article>
+
+    </section>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="cerrar" aria-label="Cerrar">&times;</button>
+            <h2 id="modalTitle">Arcangel</h2>
+            <p><strong>Top mundial:</strong> <span id="topMundial">#219</span></p>
+            <p><strong>Seguidores:</strong> <span id="seguidores">18,090,820</span></p>
+            <p><strong>Oyentes mensuales:</strong> <span id="oyentes">28,595,473</span></p>
+        </div>
+    </div>
+
+    <script src="infoAdd.js"></script>
+    <script src="cart.js"></script>
+    <div class="fixed-cart">
+        <a href="./cart.html">🛒</a>
+    </div>
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('page-loader');
+            if (!loader) return;
+            loader.classList.add('loaded');
+            setTimeout(() => {
+                if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+            }, 600);
+        });
+    </script>
+</body>
+</html>
